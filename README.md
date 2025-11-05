@@ -1,2 +1,1 @@
-# repository-practice
-for practice
+﻿lanruoxin init branch lanruoxin_dev
